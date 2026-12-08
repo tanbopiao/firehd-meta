@@ -1,0 +1,41 @@
+{
+  "table_id": "ERSHIBAXIU-SYMBOL-TABLE",
+  "version": "v0.1",
+  "date": "2026-12-01",
+  "status": "推演稿（待拍板）",
+  "notes": [
+    "三值坐标为「按宿序顺排」推演口径：宿序 index 0..27 按四进制三值位展开（低位在前），28/81 入册，余 53 坐标悬枢待名；分配规则待用户拍板后可换表。",
+    "width_deg 为占位值，仅用于编解码器换表迁移自测，不代表真实宿界宽度；天文口径核定后替换，坐标值不变。",
+    "距星采用传统定标星（拜耳记号）；禽兽、七曜按通行配属。"
+  ],
+  "mansions": [
+    {"id": "角", "xiang": "东方青龙", "index": 0,  "juxing": "α Vir",  "qinshou": "蛟", "yao": "木", "trits": [0,0,0,0], "width_deg": 12.0},
+    {"id": "亢", "xiang": "东方青龙", "index": 1,  "juxing": "κ Vir",  "qinshou": "龙", "yao": "金", "trits": [1,0,0,0], "width_deg": 9.0},
+    {"id": "氐", "xiang": "东方青龙", "index": 2,  "juxing": "α Lib",  "qinshou": "貉", "yao": "土", "trits": [2,0,0,0], "width_deg": 15.0},
+    {"id": "房", "xiang": "东方青龙", "index": 3,  "juxing": "π Sco",  "qinshou": "兔", "yao": "日", "trits": [0,1,0,0], "width_deg": 5.0},
+    {"id": "心", "xiang": "东方青龙", "index": 4,  "juxing": "σ Sco",  "qinshou": "狐", "yao": "月", "trits": [1,1,0,0], "width_deg": 7.0},
+    {"id": "尾", "xiang": "东方青龙", "index": 5,  "juxing": "μ1 Sco", "qinshou": "虎", "yao": "火", "trits": [2,1,0,0], "width_deg": 16.0},
+    {"id": "箕", "xiang": "东方青龙", "index": 6,  "juxing": "γ Sgr",  "qinshou": "豹", "yao": "水", "trits": [0,2,0,0], "width_deg": 9.0},
+    {"id": "斗", "xiang": "北方玄武", "index": 7,  "juxing": "φ Sgr",  "qinshou": "獬", "yao": "木", "trits": [1,2,0,0], "width_deg": 24.0},
+    {"id": "牛", "xiang": "北方玄武", "index": 8,  "juxing": "β Cap",  "qinshou": "牛", "yao": "金", "trits": [2,2,0,0], "width_deg": 7.0},
+    {"id": "女", "xiang": "北方玄武", "index": 9,  "juxing": "ε Aqr",  "qinshou": "蝠", "yao": "土", "trits": [0,0,1,0], "width_deg": 10.0},
+    {"id": "虚", "xiang": "北方玄武", "index": 10, "juxing": "β Aqr",  "qinshou": "鼠", "yao": "日", "trits": [1,0,1,0], "width_deg": 9.0},
+    {"id": "危", "xiang": "北方玄武", "index": 11, "juxing": "α Aqr",  "qinshou": "燕", "yao": "月", "trits": [2,0,1,0], "width_deg": 15.0},
+    {"id": "室", "xiang": "北方玄武", "index": 12, "juxing": "α Peg",  "qinshou": "猪", "yao": "火", "trits": [0,1,1,0], "width_deg": 17.0},
+    {"id": "壁", "xiang": "北方玄武", "index": 13, "juxing": "γ Peg",  "qinshou": "貐", "yao": "水", "trits": [1,1,1,0], "width_deg": 8.0},
+    {"id": "奎", "xiang": "西方白虎", "index": 14, "juxing": "η And",  "qinshou": "狼", "yao": "木", "trits": [2,1,1,0], "width_deg": 16.0},
+    {"id": "娄", "xiang": "西方白虎", "index": 15, "juxing": "β Ari",  "qinshou": "狗", "yao": "金", "trits": [0,2,1,0], "width_deg": 11.0},
+    {"id": "胃", "xiang": "西方白虎", "index": 16, "juxing": "35 Ari", "qinshou": "雉", "yao": "土", "trits": [1,2,1,0], "width_deg": 15.0},
+    {"id": "昴", "xiang": "西方白虎", "index": 17, "juxing": "17 Tau", "qinshou": "鸡", "yao": "日", "trits": [2,2,1,0], "width_deg": 11.0},
+    {"id": "毕", "xiang": "西方白虎", "index": 18, "juxing": "ε Tau",  "qinshou": "乌", "yao": "月", "trits": [0,0,2,0], "width_deg": 16.0},
+    {"id": "觜", "xiang": "西方白虎", "index": 19, "juxing": "λ Ori",  "qinshou": "猴", "yao": "火", "trits": [1,0,2,0], "width_deg": 1.0},
+    {"id": "参", "xiang": "西方白虎", "index": 20, "juxing": "δ Ori",  "qinshou": "猿", "yao": "水", "trits": [2,0,2,0], "width_deg": 9.0},
+    {"id": "井", "xiang": "南方朱雀", "index": 21, "juxing": "μ Gem",  "qinshou": "犴", "yao": "木", "trits": [0,1,2,0], "width_deg": 33.0},
+    {"id": "鬼", "xiang": "南方朱雀", "index": 22, "juxing": "θ Cnc",  "qinshou": "羊", "yao": "金", "trits": [1,1,2,0], "width_deg": 4.0},
+    {"id": "柳", "xiang": "南方朱雀", "index": 23, "juxing": "δ Hya",  "qinshou": "獐", "yao": "土", "trits": [2,1,2,0], "width_deg": 14.0},
+    {"id": "星", "xiang": "南方朱雀", "index": 24, "juxing": "α Hya",  "qinshou": "马", "yao": "日", "trits": [0,2,2,0], "width_deg": 7.0},
+    {"id": "张", "xiang": "南方朱雀", "index": 25, "juxing": "υ1 Hya", "qinshou": "鹿", "yao": "月", "trits": [1,2,2,0], "width_deg": 17.0},
+    {"id": "翼", "xiang": "南方朱雀", "index": 26, "juxing": "α Crt",  "qinshou": "蛇", "yao": "火", "trits": [2,2,2,0], "width_deg": 19.0},
+    {"id": "轸", "xiang": "南方朱雀", "index": 27, "juxing": "γ Crv",  "qinshou": "蚓", "yao": "水", "trits": [0,0,0,1], "width_deg": 17.0}
+  ]
+}
