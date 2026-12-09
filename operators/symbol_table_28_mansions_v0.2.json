@@ -1,0 +1,463 @@
+{
+  "table_id": "ERSHIBAXIU-SYMBOL-TABLE",
+  "version": "v0.2",
+  "date": "2026-12-01",
+  "status": "推演稿（draft）",
+  "notes": [
+    "v0.2 增量（2026-12-01 用户指正「星宿应该是时序+空间坐标」）：宿ID 升级为时空一体标识，新增 temporal_slot 时序槽位字段（28 槽环形周期，月一夜一宿）；index 保留为空间环序（自角宿起自西向东）。",
+    "两轴独立演化：temporal_slot 重排不动空间边界；width_deg 调整不动时序槽位。坐标串（宿ID+偏移+表版本）在两轴各自演化下均不变。",
+    "temporal_slot 初值＝index（推演口径：月行次序即宿序）；三值坐标仍按宿序顺排，分配规则可换表。",
+    "width_deg 为占位值，仅用于换表迁移自测；距星采用传统定标星（拜耳记号）；禽兽、七曜按通行配属。"
+  ],
+  "mansions": [
+    {
+      "id": "角",
+      "xiang": "东方青龙",
+      "index": 0,
+      "juxing": "α Vir",
+      "qinshou": "蛟",
+      "yao": "木",
+      "trits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width_deg": 12.0,
+      "temporal_slot": 0
+    },
+    {
+      "id": "亢",
+      "xiang": "东方青龙",
+      "index": 1,
+      "juxing": "κ Vir",
+      "qinshou": "龙",
+      "yao": "金",
+      "trits": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "width_deg": 9.0,
+      "temporal_slot": 1
+    },
+    {
+      "id": "氐",
+      "xiang": "东方青龙",
+      "index": 2,
+      "juxing": "α Lib",
+      "qinshou": "貉",
+      "yao": "土",
+      "trits": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "width_deg": 15.0,
+      "temporal_slot": 2
+    },
+    {
+      "id": "房",
+      "xiang": "东方青龙",
+      "index": 3,
+      "juxing": "π Sco",
+      "qinshou": "兔",
+      "yao": "日",
+      "trits": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "width_deg": 5.0,
+      "temporal_slot": 3
+    },
+    {
+      "id": "心",
+      "xiang": "东方青龙",
+      "index": 4,
+      "juxing": "σ Sco",
+      "qinshou": "狐",
+      "yao": "月",
+      "trits": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "width_deg": 7.0,
+      "temporal_slot": 4
+    },
+    {
+      "id": "尾",
+      "xiang": "东方青龙",
+      "index": 5,
+      "juxing": "μ1 Sco",
+      "qinshou": "虎",
+      "yao": "火",
+      "trits": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "width_deg": 16.0,
+      "temporal_slot": 5
+    },
+    {
+      "id": "箕",
+      "xiang": "东方青龙",
+      "index": 6,
+      "juxing": "γ Sgr",
+      "qinshou": "豹",
+      "yao": "水",
+      "trits": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "width_deg": 9.0,
+      "temporal_slot": 6
+    },
+    {
+      "id": "斗",
+      "xiang": "北方玄武",
+      "index": 7,
+      "juxing": "φ Sgr",
+      "qinshou": "獬",
+      "yao": "木",
+      "trits": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "width_deg": 24.0,
+      "temporal_slot": 7
+    },
+    {
+      "id": "牛",
+      "xiang": "北方玄武",
+      "index": 8,
+      "juxing": "β Cap",
+      "qinshou": "牛",
+      "yao": "金",
+      "trits": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "width_deg": 7.0,
+      "temporal_slot": 8
+    },
+    {
+      "id": "女",
+      "xiang": "北方玄武",
+      "index": 9,
+      "juxing": "ε Aqr",
+      "qinshou": "蝠",
+      "yao": "土",
+      "trits": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "width_deg": 10.0,
+      "temporal_slot": 9
+    },
+    {
+      "id": "虚",
+      "xiang": "北方玄武",
+      "index": 10,
+      "juxing": "β Aqr",
+      "qinshou": "鼠",
+      "yao": "日",
+      "trits": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "width_deg": 9.0,
+      "temporal_slot": 10
+    },
+    {
+      "id": "危",
+      "xiang": "北方玄武",
+      "index": 11,
+      "juxing": "α Aqr",
+      "qinshou": "燕",
+      "yao": "月",
+      "trits": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "width_deg": 15.0,
+      "temporal_slot": 11
+    },
+    {
+      "id": "室",
+      "xiang": "北方玄武",
+      "index": 12,
+      "juxing": "α Peg",
+      "qinshou": "猪",
+      "yao": "火",
+      "trits": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "width_deg": 17.0,
+      "temporal_slot": 12
+    },
+    {
+      "id": "壁",
+      "xiang": "北方玄武",
+      "index": 13,
+      "juxing": "γ Peg",
+      "qinshou": "貐",
+      "yao": "水",
+      "trits": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "width_deg": 8.0,
+      "temporal_slot": 13
+    },
+    {
+      "id": "奎",
+      "xiang": "西方白虎",
+      "index": 14,
+      "juxing": "η And",
+      "qinshou": "狼",
+      "yao": "木",
+      "trits": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "width_deg": 16.0,
+      "temporal_slot": 14
+    },
+    {
+      "id": "娄",
+      "xiang": "西方白虎",
+      "index": 15,
+      "juxing": "β Ari",
+      "qinshou": "狗",
+      "yao": "金",
+      "trits": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "width_deg": 11.0,
+      "temporal_slot": 15
+    },
+    {
+      "id": "胃",
+      "xiang": "西方白虎",
+      "index": 16,
+      "juxing": "35 Ari",
+      "qinshou": "雉",
+      "yao": "土",
+      "trits": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "width_deg": 15.0,
+      "temporal_slot": 16
+    },
+    {
+      "id": "昴",
+      "xiang": "西方白虎",
+      "index": 17,
+      "juxing": "17 Tau",
+      "qinshou": "鸡",
+      "yao": "日",
+      "trits": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "width_deg": 11.0,
+      "temporal_slot": 17
+    },
+    {
+      "id": "毕",
+      "xiang": "西方白虎",
+      "index": 18,
+      "juxing": "ε Tau",
+      "qinshou": "乌",
+      "yao": "月",
+      "trits": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "width_deg": 16.0,
+      "temporal_slot": 18
+    },
+    {
+      "id": "觜",
+      "xiang": "西方白虎",
+      "index": 19,
+      "juxing": "λ Ori",
+      "qinshou": "猴",
+      "yao": "火",
+      "trits": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "width_deg": 1.0,
+      "temporal_slot": 19
+    },
+    {
+      "id": "参",
+      "xiang": "西方白虎",
+      "index": 20,
+      "juxing": "δ Ori",
+      "qinshou": "猿",
+      "yao": "水",
+      "trits": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "width_deg": 9.0,
+      "temporal_slot": 20
+    },
+    {
+      "id": "井",
+      "xiang": "南方朱雀",
+      "index": 21,
+      "juxing": "μ Gem",
+      "qinshou": "犴",
+      "yao": "木",
+      "trits": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "width_deg": 33.0,
+      "temporal_slot": 21
+    },
+    {
+      "id": "鬼",
+      "xiang": "南方朱雀",
+      "index": 22,
+      "juxing": "θ Cnc",
+      "qinshou": "羊",
+      "yao": "金",
+      "trits": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "width_deg": 4.0,
+      "temporal_slot": 22
+    },
+    {
+      "id": "柳",
+      "xiang": "南方朱雀",
+      "index": 23,
+      "juxing": "δ Hya",
+      "qinshou": "獐",
+      "yao": "土",
+      "trits": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "width_deg": 14.0,
+      "temporal_slot": 23
+    },
+    {
+      "id": "星",
+      "xiang": "南方朱雀",
+      "index": 24,
+      "juxing": "α Hya",
+      "qinshou": "马",
+      "yao": "日",
+      "trits": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "width_deg": 7.0,
+      "temporal_slot": 24
+    },
+    {
+      "id": "张",
+      "xiang": "南方朱雀",
+      "index": 25,
+      "juxing": "υ1 Hya",
+      "qinshou": "鹿",
+      "yao": "月",
+      "trits": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "width_deg": 17.0,
+      "temporal_slot": 25
+    },
+    {
+      "id": "翼",
+      "xiang": "南方朱雀",
+      "index": 26,
+      "juxing": "α Crt",
+      "qinshou": "蛇",
+      "yao": "火",
+      "trits": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "width_deg": 19.0,
+      "temporal_slot": 26
+    },
+    {
+      "id": "轸",
+      "xiang": "南方朱雀",
+      "index": 27,
+      "juxing": "γ Crv",
+      "qinshou": "蚓",
+      "yao": "水",
+      "trits": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "width_deg": 17.0,
+      "temporal_slot": 27
+    }
+  ],
+  "cycle_period": 28
+}
