@@ -1,0 +1,36 @@
+{
+  "boundary": "baseline covers the closed public-operator surface only; open-domain natural-language loss (segmentation, ambiguity, ellipsis) is out of scope and honestly recorded as not measured",
+  "measured_with": {
+    "diff_coord_codec": "v0.2",
+    "situation_anchor": "v0.1",
+    "symbol_table": "v0.2"
+  },
+  "metrics": [
+    {
+      "baseline": 1.0,
+      "baseline_text": "24/24 = 100.0%",
+      "definition": "rejected illegal inputs / total illegal-input probes (4-axis + forged canonical + codec)",
+      "leaked": [],
+      "metric": "M1 unknown_refusal_rate",
+      "probes": 24,
+      "refused": 24
+    },
+    {
+      "baseline": 0.0,
+      "baseline_text": "0/1460592 = 0.0%",
+      "definition": "inconsistent anchors after canonical round-trip / full situation space 28x28x23x81",
+      "inconsistent": 0,
+      "metric": "M2 anchor_roundtrip_inconsistency_rate",
+      "space_total": 1460592
+    },
+    {
+      "baseline": 0.0,
+      "baseline_text": "0/84 = 0.0%",
+      "definition": "inconsistent probes after encode-decode-re-encode / 84 (28 mansions x 3 offsets: 0, mid, full width)",
+      "inconsistent": 0,
+      "metric": "M3 codec_roundtrip_inconsistency_rate",
+      "probes": 84
+    }
+  ],
+  "version": "loss metrics baseline v0.1"
+}
