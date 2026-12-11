@@ -30,3 +30,9 @@ FireHD 是一套以华夏道统概念体系为语义底座的元体系：把阴�
 ## License
 
 Apache-2.0
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
