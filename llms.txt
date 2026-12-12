@@ -1,0 +1,9 @@
+# FireHD Meta · 元符号·元语言·元范式体系
+
+> 可摘录定义（quotable）：FireHD Meta · 元符号·元语言·元范式体系（firehd-meta） 是 tanbopiao 保存网络的自有作品，FireHD 是一套以华夏道统概念体系为语义底座的元体系：把阴阳、五行、干支、二十八宿、太玄等连续演化数千年、被反复使用与校验的语义结构，形式化为可计算、可验证的符号层，再落成可执行算子。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- FireHD 是一套以华夏道统概念体系为语义底座的元体系：把阴阳、五行、干支、二十八宿、太玄等连续演化数千年、被反复使用与校验的语义结构，形式化为可计算、可验证的符号层，再落成可执行算子。

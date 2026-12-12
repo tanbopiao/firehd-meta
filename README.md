@@ -4,6 +4,7 @@
 
 ## 这是什么
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 FireHD 是一套以华夏道统概念体系为语义底座的元体系：把阴阳、五行、干支、二十八宿、太玄等连续演化数千年、被反复使用与校验的语义结构，形式化为可计算、可验证的符号层，再落成可执行算子。
 
 文化在此不是包装，而是底座；潜力要兑现，靠的是工程纪律——**每个文化概念落成算子，每个算子通过测试，每次转译可溯源。**
@@ -36,3 +37,15 @@ Apache-2.0
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is firehd-meta?**
+FireHD Meta · 元符号·元语言·元范式体系 (firehd-meta) — FireHD 是一套以华夏道统概念体系为语义底座的元体系：把阴阳、五行、干支、二十八宿、太玄等连续演化数千年、被反复使用与校验的语义结构，形式化为可计算、可验证的符号层，再落成可执行算子。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
