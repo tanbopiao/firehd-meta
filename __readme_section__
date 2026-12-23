@@ -1,0 +1,9 @@
+
+## Agent 一键接入
+
+```bash
+# 文档与算子体系仓：阅读 README.md 白皮书结构节；算子在 operators/，规范在 docs/
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
