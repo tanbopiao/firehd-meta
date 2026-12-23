@@ -1,0 +1,108 @@
+{
+ "boundary": "设计稿仅供评审：本文件为窄触发式 what-if 假想投影（模拟，不 declare），新句式是否入册解释器规则表须经用户拍板后另行办理；基座正本与规则表在本文件产出过程中未被修改。",
+ "measured_with": "pattern_audit_v0.1.py 在册口径 + pattern_audit_corpus_v0.1.json（419条，2026-12-20）+ pattern_audit_candidates_v0.1.json 宽口径 + pattern_audit_whatif_v0.1.json 投影口径",
+ "method": "对 what-if v0.1 四族中可窄化三族（之属格、而字句、断辞族）做数据驱动窄触发式设计并重跑同一投影：从各族 gain/conflict 全量条目提取判别形状，窄化原则＝负向排除在册宽句式核心字（不/无，即 M1 不X/无X 与 M2 X而不Y 的判定域），使假想触发式只申索在册模式未覆盖的残差域；gain/conflict 口径同 what-if v0.1（gain＝原未命中且被命中，conflict＝原已命中且被同时命中，为误命中风险上界）。",
+ "narrow_principle": "负向排除式窄触发：^(?!.*[不无]) 前置卫哨。构造上与 M1/M2 判定域不相交，多命中在构造上被消除（本语料实测三族 conflict 全部为 0）；代价是不覆盖含否定字的潜在属格/而字句条目（该域归 M1/M2 既有裁决，不属残差）。",
+ "baseline": {
+  "total": 419,
+  "matched": 160,
+  "unmatched": 259,
+  "pct": 38.2
+ },
+ "families": {
+  "zhigen_potential_M4": {
+   "label": "之属格（潜在M4族：X之Y溯源归藏）",
+   "wide_regex": "之",
+   "narrow_regex": "^(?!.*[不无]).*之",
+   "gain_wide": 35,
+   "gain_narrow": 35,
+   "conflict_wide": 20,
+   "conflict_narrow": 0,
+   "gain_samples": [
+    "有名，万物之母",
+    "此两者，同出而异名，同谓之玄",
+    "玄之又玄，众妙之门",
+    "天下皆知美之为美，斯恶已",
+    "斧刃蛾蛾，利匠人之贞",
+    "幽装，莫见之行"
+   ],
+   "conflict_samples_wide": [
+    "无名，天地之始",
+    "皆知善之为善，斯不善已",
+    "是以圣人处无为之事，行不言之教",
+    "更之小得，用无不利",
+    "觥羊之毅，鸣不类",
+    "窥之无间，大幽之门"
+   ]
+  },
+  "erzhi_potential_M2": {
+   "label": "而字句（潜在M2族：X而Y对冲共存）",
+   "wide_regex": "而",
+   "narrow_regex": "^(?!.*[不无]).*而",
+   "gain_wide": 5,
+   "gain_narrow": 5,
+   "conflict_wide": 7,
+   "conflict_narrow": 0,
+   "gain_samples": [
+    "此两者，同出而异名，同谓之玄",
+    "得七而九，弃盛乘衰",
+    "魁而颜而，玉帛班而，决欲收寇",
+    "尔仪而悲，坎我西阶",
+    "穷其穷，而民好中"
+   ],
+   "conflict_samples_wide": [
+    "万物作焉而不辞，生而不有，为而不恃，功成而弗居",
+    "不田而毂，食不当",
+    "畜盘而衍，不夺时",
+    "极阳征阴，不移日而应",
+    "不濯釜而烹，不洁志",
+    "积不用而至于大用，君子介心"
+   ]
+  },
+  "duanci_potential_M3": {
+   "label": "吉凶断辞族（潜在M3族：物壮则老式自耗断言）",
+   "wide_regex": "([过厉吝咎凶吉悔]([，。]|$))|(是谓|谓之)",
+   "narrow_regex": "^(?!.*[不无]).*(?:[过厉吝咎凶吉悔](?:[，。]|$)|是谓|谓之)",
+   "gain_wide": 7,
+   "gain_narrow": 7,
+   "conflict_wide": 4,
+   "conflict_narrow": 0,
+   "gain_samples": [
+    "此两者，同出而异名，同谓之玄",
+    "匪誉匪咎，克守厥家",
+    "见鷕及獭，深居逃凶",
+    "鬼魂疑嚘鸣，弋木之鸟，射穴之狐，反目耳，厉",
+    "离如娄如，赤肉鸱枭，厉",
+    "好小好危，丧其缊袍，厉"
+   ],
+   "conflict_samples_wide": [
+    "装无离，利征咎",
+    "雨降于地，不得止，不得过",
+    "阴行阳从，利作不凶",
+    "止于止，内明无咎"
+   ]
+  }
+ },
+ "combined_narrow": {
+  "families_included": "三族（之属格、而字句、断辞族）；叠字象辞族需新立叠字模式，不入本投影；否定变体族为空族，不入",
+  "gain_union": 44,
+  "conflict": 0,
+  "coverage": "204/419",
+  "pct": 48.7
+ },
+ "wide_vs_narrow": {
+  "wide_four_family_ceiling": {
+   "gain": 65,
+   "conflict": 40,
+   "pct": 53.7
+  },
+  "narrow_three_family": {
+   "gain": 44,
+   "conflict": 0,
+   "pct": 48.7
+  },
+  "note": "宽口径 53.7% 含叠字族 23 条收益与 40 条冲突；窄口径 48.7% 零冲突且不含叠字族，两口径不可直接相减，逐族对照见 families。"
+ },
+ "diezi_note": "叠字象辞族（gain 23 / conflict 11，宽口径 (.)\\1）为泛语象形状，需新立叠字象辞模式方可评审，窄触发式不适用，不入本投影。",
+ "reading": "窄触发式把三族假想冲突从 40 条压到 0 条、收益 47 条全保留（并集 44 条，跨族重叠 3 条），覆盖率上限 38.19%→48.7%（零冲突）；待拍板⑧的评审依据由「收益与冲突同量级」变为「窄口径下收益独占、冲突归零」，逐族 declare 的风险敞口显著收窄。"
+}
