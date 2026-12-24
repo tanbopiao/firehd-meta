@@ -1,0 +1,42 @@
+{
+ "boundary": "申请稿非 declare：本文件把窄触发式设计稿 v0.1 的实测结论整理为逐族 declare 入册申请（扩展在册 M2/M3/M4 触发式新增分支），解释器规则表在本稿产出过程中未被修改；是否入册须经用户拍板（待拍板⑧）后另行办理。",
+ "measured_with": "pattern_audit_v0.1.py 在册口径 + pattern_audit_corpus_v0.1.json（419条）+ pattern_audit_whatif_narrow_v0.1.json（12-23 实测：三族收益 47 条全保留、conflict 40→0）",
+ "method": "逐族申请稿：每族给出拟新增触发式分支、归属模式、裁决优先级、命中迁移映射、declare 后机械验收判据与回滚条件；判据前置——验收全部可用 pattern_audit 重跑机械复核，不依赖人工判断。",
+ "declare_form": {
+  "type": "扩展在册模式触发式（新增分支），非新建模式",
+  "priority": "新增分支挂各模式触发式最低优先（在册分支先行）；窄卫哨 ^(?!.*[不无]) 与 M1/M2 在册判定域构造上不相交，整体裁决顺序不变",
+  "families": {
+   "M4_之属格分支": {
+    "target_mode": "M4（溯源归藏向）",
+    "new_trigger": "^(?!.*[不无]).*之",
+    "expected_gain": 35,
+    "mapping": "命中条目按 M4 语义赋态（X之Y 溯源归藏）",
+    "evidence": "gain 35/35 保留、conflict 20→0（12-23 实测）"
+   },
+   "M2_而字句分支": {
+    "target_mode": "M2（对冲共存向）",
+    "new_trigger": "^(?!.*[不无]).*而",
+    "expected_gain": 5,
+    "mapping": "命中条目按 M2 语义赋态（X而Y 对冲共存）",
+    "evidence": "gain 5/5 保留、conflict 7→0（12-23 实测）"
+   },
+   "M3_断辞分支": {
+    "target_mode": "M3（自耗断言向）",
+    "new_trigger": "^(?!.*[不无]).*(?:[过厉吝咎凶吉悔](?:[，。]|$)|是谓|谓之)",
+    "expected_gain": 7,
+    "mapping": "命中条目按 M3 语义赋态（断辞收尾自耗断言）",
+    "evidence": "gain 7/7 保留、conflict 4→0（12-23 实测）"
+   }
+  }
+ },
+ "acceptance": {
+  "pre": "declare 前基线：matched 160/419=38.19%，unmatched 259，multi 0（12-20 实测）",
+  "post": "declare 后重跑 pattern_audit（含新分支）须逐项相等：matched 204/419=48.7%（+44）、unmatched 215（-44）、multi 0、invalid 0",
+  "per_family": {
+   "M4/M2/M3 新增命中": "35/5/7（跨族重叠 3 条已去重）"
+  },
+  "rollback": "declare 后任一班次实跑出现 multi>0、matched 偏离 204、或新增命中条目语义赋态明显错位，即回滚该分支（分支级开关，逐族独立回滚不牵连在册口径）"
+ },
+ "out_of_scope": "叠字象辞族（gain 23/conflict 11）需新立叠字模式，不在本申请稿；含否定字的属格/而字句条目归 M1/M2 既有裁决，不属残差，不申请覆盖。",
+ "reading": "待拍板⑧的落地件已备齐：拍板同意后按本稿逐族入册即可，入册后验收与回滚全部机械化，无需额外人工口径。"
+}
