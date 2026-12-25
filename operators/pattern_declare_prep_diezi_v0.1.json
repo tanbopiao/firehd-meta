@@ -1,0 +1,46 @@
+{
+ "boundary": "本件为设计稿非 declare：叠字象辞新分支是否入册解释器规则表须经用户拍板后另行办理；产出过程中基座正本与规则表未被修改。",
+ "measured_with": "pattern_audit_v0.1 对 pattern_audit_corpus_v0.1.json 全量 419 条语料（道德经 14＋太玄经 405），与覆盖基线实测 v0.1 同底座。",
+ "method": "宽口径复测（叠字正则 (.)\\1 直挂最低优先）→ 冲突归因 → 负向排除式窄触发（前置 ^(?!.*[不无]) 卫哨）→ 单族与三族 declare 准备稿组合两场景模拟；全部数字为本语料实测，非估计。",
+ "wide_vs_narrow": {
+  "wide": {
+   "trigger": "(.)\\1",
+   "hits": 34,
+   "unmatched_gain": 23,
+   "conflict_with_in_register": 11,
+   "conflict_attribution": "11 条冲突全部含不/无，属在册 M1 不X/无X 判定域，与 12-22 投影 conflict 11 一致"
+  },
+  "narrow": {
+   "trigger": "^(?!.*[不无]).*(.)\\1",
+   "gain": 23,
+   "conflict_with_in_register": 0,
+   "guard_cost": "23 条收益中含不/无者 0 条，卫哨在本语料零误伤",
+   "conflict_neg_coverage": "11 条冲突中含不/无者 11 条，卫哨全数排除"
+  }
+ },
+ "declare_form_proposal": {
+  "form": "新建叠字象辞分支（非扩展现有 M2/M3/M4：叠字为泛语象形状，三族准备稿的迁移映射不适用），挂全部在册模式与三族分支之后最末优先",
+  "new_trigger": "^(?!.*[不无]).*(.)\\1",
+  "expected_gain_standalone": 23,
+  "expected_gain_combined_exclusive": 21,
+  "mode_semantics": "待拍板：叠字象辞向的语义归属（象辞显形向或另立）属入册口径，本稿只定触发形状与数字，不定语义",
+  "cross_family_overlap": {
+   "with": "M4_之属格分支",
+   "count": 2,
+   "samples": [
+    "利舌哇哇，商儿之真",
+    "斧刃蛾蛾，利匠人之贞"
+   ],
+   "resolution": "优先级归 M4（三族分支在前），叠字分支只取残差"
+  },
+  "evidence": "pattern_audit_candidates_v0.1.json diezi_redup 族（23 条）＋pattern_audit_whatif_v0.1.json（宽口径 gain 23/conflict 11）"
+ },
+ "acceptance": {
+  "pre": "declare 前基线：matched 160/419=38.19%，unmatched 259，multi 0",
+  "post_standalone": "仅 declare 叠字分支：matched 183/419=43.7%（+23）",
+  "post_combined": "叠字分支并入三族 declare 准备稿四族齐 declare：matched 225/419=53.7%（并集 65，对在册模式 multi 增量 0；逐族独占 M4=35/M2=4/M3=5/叠字=21）",
+  "rollback": "分支级回滚：叠字分支独立开关，回滚不影响三族准备稿任一分支"
+ },
+ "out_of_scope": "叠字象辞向的语义命名与模式归属；开放域泛化（本数字为 419 条典籍语料实测，不担保开放域零冲突）。",
+ "reading": "待拍板⑧的评审底座至此补齐最后一块：四族中叠字族由「需新立模式、无法窄化」变为「同一卫哨即可零冲突窄化」，四族齐 declare 的覆盖率上限为 221/419=52.7%，仍低于宽口径 53.7% 上界但零冲突；是否 declare 仍待用户拍板，本稿不改变任何在册口径。"
+}
