@@ -1,0 +1,51 @@
+{
+  "version": "v0.1",
+  "boundary": {
+    "kind": "probe_design_draft_not_declare",
+    "embedding_choice": "口径A直接R3仅作测量基准，方案稿待拍板项1（A/B）仍待拍板",
+    "graph_metric": "方案稿建议的v0.1口径（BFS最短路径）",
+    "no_physics_claim": "不宣称对应任何物理时空",
+    "base_readonly": "基座正本与解释器规则表只读未改"
+  },
+  "C1_injectivity": {
+    "base_nodes": 18032,
+    "base_distinct": 18032,
+    "pass": true,
+    "full_space": 1460592,
+    "full_distinct": 1460592,
+    "full_pass": true
+  },
+  "C2_adjacency": {
+    "symmetric": true,
+    "ring_closure_t27_t0": true,
+    "no_wrap_x": true,
+    "no_wrap_s": true,
+    "pass": true
+  },
+  "C3_distortion": {
+    "sources": 16,
+    "pairs": 288496,
+    "ratio_max": 1.7321,
+    "ratio_mean": 1.5093,
+    "ring_pairs": 115920,
+    "ring_ratio_max": 1.7321,
+    "ring_ratio_mean": 1.5245,
+    "triangle_spot_check_pass": true,
+    "pass": true
+  },
+  "C4_roundtrip": {
+    "samples": 20000,
+    "noise_bound": 0.4,
+    "recovered": 20000,
+    "rate": 1.0,
+    "pass": true
+  },
+  "C5_fiber_preserved": {
+    "smoothing": "底空间标量场核平滑（连续化操作实例）",
+    "field_actually_changed": true,
+    "fiber_hash_before": "8ab918f52ed65392",
+    "fiber_hash_after": "8ab918f52ed65392",
+    "pass": true
+  },
+  "all_pass": true
+}
