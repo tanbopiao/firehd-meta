@@ -1,0 +1,46 @@
+{
+  "probe": "celestial_clock_probe",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "checks": {
+    "C1_ring_closure": {
+      "slots_unique_0_27": true,
+      "successor_closed_27_0": true,
+      "predecessor_unique": true,
+      "pass": true
+    },
+    "C2_dual_scale_injective": {
+      "index_each_once": true,
+      "temporal_slot_each_once": true,
+      "every_mansion_on_both_axes": true,
+      "pass": true
+    },
+    "C3_pointer_scale_separation": {
+      "temporal_rotation_keeps_ring": true,
+      "temporal_rotation_keeps_spatial_fields": true,
+      "pointer_readout_domain_stable": true,
+      "tick_valid_domain_invariant": true,
+      "width_change_keeps_temporal_slots": true,
+      "width_change_actually_moves_spatial": true,
+      "pass": true
+    },
+    "C4_multi_pointer": {
+      "month_hand_period": 28,
+      "week_hand_period": 7,
+      "joint_state_injective_over_lcm": true,
+      "week_hand_readable_alone": true,
+      "all_readings_in_domain": true,
+      "yao_cycle_period7_on_real_table": true,
+      "yao_seven_kinds_each_four": true,
+      "pass": true
+    },
+    "C5_situation_anchor_alignment": {
+      "pairs_attempted": 784,
+      "anchors_built": 784,
+      "canonical_prefix_SIT": true,
+      "tick_domain_independent_of_mansion": true,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
