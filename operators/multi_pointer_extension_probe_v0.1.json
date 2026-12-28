@@ -1,0 +1,100 @@
+{
+  "probe": "multi_pointer_extension_probe",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "checks": {
+    "C1_week_hand_redundant": {
+      "week_derivable_from_month": true,
+      "joint_states_over_28": 28,
+      "month_alone_states": 28,
+      "marginal_discrimination_zero": true,
+      "yao_cycle_period7_on_real_table": true,
+      "pass": true
+    },
+    "C2_xun_hand_extension": {
+      "periods": [
+        28,
+        7,
+        10
+      ],
+      "lcm_window": 140,
+      "measured_distinct_states": 140,
+      "injective_over_lcm": true,
+      "window_gain_factor": 5,
+      "pass": true
+    },
+    "C3_coprime_maximizes_window": {
+      "rows": [
+        {
+          "period": 5,
+          "gcd_with_28": 1,
+          "lcm_window": 140,
+          "measured_distinct_states": 140,
+          "matches_lcm": true,
+          "extension_class": "full"
+        },
+        {
+          "period": 7,
+          "gcd_with_28": 7,
+          "lcm_window": 28,
+          "measured_distinct_states": 28,
+          "matches_lcm": true,
+          "extension_class": "zero"
+        },
+        {
+          "period": 9,
+          "gcd_with_28": 1,
+          "lcm_window": 252,
+          "measured_distinct_states": 252,
+          "matches_lcm": true,
+          "extension_class": "full"
+        },
+        {
+          "period": 10,
+          "gcd_with_28": 2,
+          "lcm_window": 140,
+          "measured_distinct_states": 140,
+          "matches_lcm": true,
+          "extension_class": "partial"
+        },
+        {
+          "period": 13,
+          "gcd_with_28": 1,
+          "lcm_window": 364,
+          "measured_distinct_states": 364,
+          "matches_lcm": true,
+          "extension_class": "full"
+        },
+        {
+          "period": 14,
+          "gcd_with_28": 14,
+          "lcm_window": 28,
+          "measured_distinct_states": 28,
+          "matches_lcm": true,
+          "extension_class": "zero"
+        }
+      ],
+      "all_measured_match_lcm": true,
+      "full_extension_periods_coprime": true,
+      "zero_extension_periods_divide_28": true,
+      "pass": true
+    },
+    "C4_pure_function_scale_separation": {
+      "hands_deterministic": true,
+      "temporal_rotation_keeps_spatial_fields": true,
+      "pointer_functions_tick_only": true,
+      "all_readings_in_legal_domain": true,
+      "pass": true
+    },
+    "C5_anchor_compatibility": {
+      "pairs_attempted": 784,
+      "anchors_built": 784,
+      "canonical_prefix_SIT": true,
+      "tick_domain_independent_of_mansion": true,
+      "anchor_domain_still_month_period": true,
+      "needle_readings_mansion_independent": true,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
