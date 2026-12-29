@@ -1,0 +1,48 @@
+{
+  "probe": "time_axis_table_swap_migration_drill",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "rotation": 5,
+  "checks": {
+    "C1_version_upgrade_zero_drift": {
+      "same_mansion_ids": true,
+      "drifted_mansions": [],
+      "v02_slot_equals_index": true,
+      "v01_uses_index_as_slot": true,
+      "pass": true
+    },
+    "C2_slot_permutation_migration": {
+      "pi_bijective": true,
+      "attributes_travel_with_mansion": true,
+      "slots_match_pi": true,
+      "slot_set_still_0_27": true,
+      "sequence_is_cyclic_shift": true,
+      "ring_closure_27_0_kept": true,
+      "pass": true
+    },
+    "C3_anchor_rebase_semantic_equivalence": {
+      "pairs_attempted": 784,
+      "anchors_built": 784,
+      "canonical_prefix_SIT": true,
+      "semantics_identical_after_migration": true,
+      "tick_domain_still_0_27": true,
+      "pass": true
+    },
+    "C4_post_migration_clock_invariants": {
+      "ring_closure_27_0": true,
+      "month_week_joint_injective_28": true,
+      "month_hand_injective": true,
+      "yao_cycle_period7_kept": true,
+      "anchors_784_rebuildable": true,
+      "pass": true
+    },
+    "C5_failure_injection_detection": {
+      "injected": "bare_renumbering_identity_stays",
+      "slot_mismatches_detected": 28,
+      "full_capture_28_of_28": true,
+      "rotation_has_no_fixed_point": true,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
