@@ -1,0 +1,147 @@
+{
+  "probe": "back_translator_coverage_measurement",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "checks": {
+    "C1_full_space_binary_split": {
+      "enumerated": 81,
+      "resolved_hits": 28,
+      "fail_closed_misses": 53,
+      "hit_set_equals_table_coords": true,
+      "no_leak_no_false_reject": true,
+      "pass": true
+    },
+    "C2_per_mansion_crosscheck": {
+      "chain_matches_table_id": true,
+      "sentence_format_ok": true,
+      "canonical_roundtrip_identity": true,
+      "pass": true
+    },
+    "C3_uncovered_profile": {
+      "uncovered_count": 53,
+      "covered_dim_profile": {
+        "0": {
+          "0": 10,
+          "1": 9,
+          "2": 9
+        },
+        "1": {
+          "0": 10,
+          "1": 9,
+          "2": 9
+        },
+        "2": {
+          "0": 10,
+          "1": 9,
+          "2": 9
+        },
+        "3": {
+          "0": 27,
+          "1": 1,
+          "2": 0
+        }
+      },
+      "uncovered_dim_profile": {
+        "0": {
+          "0": 17,
+          "1": 18,
+          "2": 18
+        },
+        "1": {
+          "0": 17,
+          "1": 18,
+          "2": 18
+        },
+        "2": {
+          "0": 17,
+          "1": 18,
+          "2": 18
+        },
+        "3": {
+          "0": 0,
+          "1": 26,
+          "2": 27
+        }
+      },
+      "min_hamming_to_covered_hist": {
+        "1": 53,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "uncovered_canonical_list": [
+        "T|0002",
+        "T|0011",
+        "T|0012",
+        "T|0021",
+        "T|0022",
+        "T|0101",
+        "T|0102",
+        "T|0111",
+        "T|0112",
+        "T|0121",
+        "T|0122",
+        "T|0201",
+        "T|0202",
+        "T|0211",
+        "T|0212",
+        "T|0221",
+        "T|0222",
+        "T|1001",
+        "T|1002",
+        "T|1011",
+        "T|1012",
+        "T|1021",
+        "T|1022",
+        "T|1101",
+        "T|1102",
+        "T|1111",
+        "T|1112",
+        "T|1121",
+        "T|1122",
+        "T|1201",
+        "T|1202",
+        "T|1211",
+        "T|1212",
+        "T|1221",
+        "T|1222",
+        "T|2001",
+        "T|2002",
+        "T|2011",
+        "T|2012",
+        "T|2021",
+        "T|2022",
+        "T|2101",
+        "T|2102",
+        "T|2111",
+        "T|2112",
+        "T|2121",
+        "T|2122",
+        "T|2201",
+        "T|2202",
+        "T|2211",
+        "T|2212",
+        "T|2221",
+        "T|2222"
+      ],
+      "hist_sums_to_uncovered": true,
+      "pass": true
+    },
+    "C4_ternary_space_invariants": {
+      "canonical_index_roundtrip_81": true,
+      "uncovered_canonical_fail_closed": true,
+      "pass": true
+    },
+    "C5_coverage_identity": {
+      "coverage_report": {
+        "covered": 28,
+        "total": 81,
+        "uncovered": 53,
+        "table": "symbol_table_28_mansions_v0.2.json"
+      },
+      "covered_plus_uncovered_eq_total": true,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

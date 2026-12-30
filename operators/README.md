@@ -284,3 +284,14 @@ python3 pattern_audit_v0.1.py
 
 - `time_axis_table_swap_probe_v0.1.py` — 迁移演练探针（五项机验＋自测 T1–T5，md5 8987654a00a8b471dbbb75d2881e74b3）
 - `time_axis_table_swap_probe_v0.1.json` — 实测结果留痕（C1–C5 数字＋口径边界，md5 6104711493acf4b7f4f2796886244ee9）
+
+## 回译分解器悬枢覆盖测量探针 v0.1（Back-Translator Coverage Probe，测量非declare）
+
+把回译分解器（back_translator_v0.1，28 宿口径）的覆盖现状在 81 首全空间逐坐标实测成数：28 命中、53 fail-closed（悬枢待名），并给未覆盖坐标的结构画像。**本件为测量探针非 declare：81 首耦合规则是否入册待拍板，本探针不做命名裁决、不提候选**；产出过程中基座正本与规则表未被修改。
+
+- **机验结果（五项全绿）**：C1 全空间二分——81 首逐坐标 resolve 实测恰 28 命中、53 ValueError fail-closed，命中集合与符号表坐标集逐点一致（零泄漏零误伤）；C2 逐宿对拍——28 个命中坐标回译链与符号表 id 逐宿一致，规范句与链一致，canonical 往返恒等；C3 未覆盖画像——已名 28 中 27 首落在 d3=0 平面（该平面 27 首全覆盖）＋轸 (0,0,0,1) 一首例外，未名 53 首全部 d3∈{1,2}（26+27），d0–d2 三维已名/未名分布均近均匀（10/9/9 对 17/18/18），且 53/53 未名首与某个已名首汉明距离恰为 1（无距离≥2 的孤岛）；C4 ternary_space 不变量——81 首 canonical/index 往返恒等，未名坐标经 resolve_canonical 同样 fail-closed；C5 覆盖率恒等式——covered+uncovered=28+53=81，与 coverage() 返回逐项一致。
+- **这份数字说明什么**：28 宿符号表的覆盖结构不是散点而是「平面＋一针」——d3=0 平面整体已名、轸单点伸出平面，悬枢待名的 53 首全在 d3∈{1,2} 两层且每首紧邻已名首；若未来耦合规则以「已名首＋一维摄动」方式补名，53 首全部可达，无结构性死角，但分配方案仍属拍板事项。
+- **口径边界**：画像为描述统计非分配建议；resolve 命中/ValueError 二分为测量口径非命名口径；本探针不改悬枢待名纪律，不宣称对应任何物理时空。
+
+- `back_translator_coverage_probe_v0.1.py` — 覆盖测量探针（五项机验＋自测 T1–T5，md5 20d7ddf00ae9e71bc82ff5aa39b481a8）
+- `back_translator_coverage_probe_v0.1.json` — 实测结果留痕（C1–C5 数字＋口径边界，md5 10caea8ada01b6a71a299f418a5489bd）
