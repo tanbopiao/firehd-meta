@@ -1,0 +1,57 @@
+{
+  "probe": "back_translator_perturbation_reach",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "checks": {
+    "C1_reach_closure": {
+      "uncovered_count": 53,
+      "reachable_uncovered": 53,
+      "all_uncovered_reachable": true,
+      "pass": true
+    },
+    "C2_edge_census": {
+      "total_edges": 60,
+      "edges_by_dim": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 54
+      },
+      "edges_by_target_value": {
+        "0": 59,
+        "1": 1,
+        "2": 0
+      },
+      "distributions_sum_to_total": true,
+      "pass": true
+    },
+    "C3_dim_asymmetry": {
+      "d3_edges": 54,
+      "d0_d2_edges": 6,
+      "d3_share": 0.9,
+      "pass": true
+    },
+    "C4_adjacency_symmetry": {
+      "edges_consistent_with_neighbors": true,
+      "neighbor_relation_symmetric_81": true,
+      "pass": true
+    },
+    "C5_mansion_endpoint_check": {
+      "edges_match_table_and_resolve": true,
+      "hub_degree_top": {
+        "轸": 7,
+        "女": 2,
+        "毕": 2,
+        "房": 2,
+        "室": 2,
+        "井": 2,
+        "箕": 2,
+        "娄": 2
+      },
+      "hub_degree_sum": 60,
+      "hub_mansions_count": 28,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
