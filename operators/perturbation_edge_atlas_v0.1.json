@@ -1,0 +1,781 @@
+{
+  "probe": "back_translator_perturbation_edge_atlas",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "checks": {
+    "C1_edge_census": {
+      "total_edges": 60,
+      "expected_edges": 60,
+      "fields_wellformed": true,
+      "pass": true
+    },
+    "C2_hamming_one_per_edge": {
+      "all_edges_hamming_one_with_matching_dim": true,
+      "pass": true
+    },
+    "C3_symmetric_dedup": {
+      "no_selfloop": true,
+      "no_duplicate_edges": true,
+      "neighbors_bidirectional": true,
+      "pass": true
+    },
+    "C4_degree_conservation": {
+      "uncovered_degree_sum": 60,
+      "hub_degree_sum": 60,
+      "no_island": true,
+      "top_hub": "轸",
+      "top_hub_degree": 7,
+      "zhen_degree_expected": 7,
+      "hub_degree_full": {
+        "轸": 7,
+        "井": 2,
+        "亢": 2,
+        "危": 2,
+        "参": 2,
+        "壁": 2,
+        "奎": 2,
+        "女": 2,
+        "娄": 2,
+        "室": 2,
+        "尾": 2,
+        "张": 2,
+        "心": 2,
+        "房": 2,
+        "斗": 2,
+        "星": 2,
+        "昴": 2,
+        "柳": 2,
+        "毕": 2,
+        "氐": 2,
+        "牛": 2,
+        "箕": 2,
+        "翼": 2,
+        "胃": 2,
+        "虚": 2,
+        "觜": 2,
+        "鬼": 2,
+        "角": 1
+      },
+      "pass": true
+    },
+    "C5_layer_attribution": {
+      "no_d0_uncovered_endpoint": true,
+      "edges_by_uncovered_d3_layer": {
+        "0": 0,
+        "1": 32,
+        "2": 28,
+        "3": 0
+      },
+      "distributions_sum_to_total": true,
+      "pass": true
+    }
+  },
+  "zhen_hub_neighbors": [
+    {
+      "coords": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "d3_layer": 1,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    },
+    {
+      "coords": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "d3_layer": 1,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    },
+    {
+      "coords": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "d3_layer": 1,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    },
+    {
+      "coords": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "d3_layer": 1,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    },
+    {
+      "coords": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "d3_layer": 1,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    },
+    {
+      "coords": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "d3_layer": 1,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    },
+    {
+      "coords": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "d3_layer": 0,
+      "named": true,
+      "mansion": "角",
+      "is_perturbation_edge_endpoint": true
+    },
+    {
+      "coords": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "d3_layer": 2,
+      "named": false,
+      "mansion": null,
+      "is_perturbation_edge_endpoint": false,
+      "uncovered_degree": 2
+    }
+  ],
+  "edge_atlas": [
+    {
+      "uncovered": "T|0002",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0000",
+      "mansion": "角",
+      "uncovered_degree": 2,
+      "hub_degree": 1
+    },
+    {
+      "uncovered": "T|0002",
+      "dim": 3,
+      "from": 2,
+      "to": 1,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|0011",
+      "dim": 2,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|0011",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0010",
+      "mansion": "女",
+      "uncovered_degree": 2,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0012",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0010",
+      "mansion": "女",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0021",
+      "dim": 2,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|0021",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0020",
+      "mansion": "毕",
+      "uncovered_degree": 2,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0022",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0020",
+      "mansion": "毕",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0101",
+      "dim": 1,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|0101",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0100",
+      "mansion": "房",
+      "uncovered_degree": 2,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0102",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0100",
+      "mansion": "房",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0111",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0110",
+      "mansion": "室",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0112",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0110",
+      "mansion": "室",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0121",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0120",
+      "mansion": "井",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0122",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0120",
+      "mansion": "井",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0201",
+      "dim": 1,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|0201",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0200",
+      "mansion": "箕",
+      "uncovered_degree": 2,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0202",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0200",
+      "mansion": "箕",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0211",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0210",
+      "mansion": "娄",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0212",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0210",
+      "mansion": "娄",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0221",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0220",
+      "mansion": "星",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|0222",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0220",
+      "mansion": "星",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1001",
+      "dim": 0,
+      "from": 1,
+      "to": 0,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|1001",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1000",
+      "mansion": "亢",
+      "uncovered_degree": 2,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1002",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1000",
+      "mansion": "亢",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1011",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1010",
+      "mansion": "虚",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1012",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1010",
+      "mansion": "虚",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1021",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1020",
+      "mansion": "觜",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1022",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1020",
+      "mansion": "觜",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1101",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1100",
+      "mansion": "心",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1102",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1100",
+      "mansion": "心",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1111",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1110",
+      "mansion": "壁",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1112",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1110",
+      "mansion": "壁",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1121",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1120",
+      "mansion": "鬼",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1122",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1120",
+      "mansion": "鬼",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1201",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1200",
+      "mansion": "斗",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1202",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1200",
+      "mansion": "斗",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1211",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1210",
+      "mansion": "胃",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1212",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1210",
+      "mansion": "胃",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1221",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|1220",
+      "mansion": "张",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|1222",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|1220",
+      "mansion": "张",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2001",
+      "dim": 0,
+      "from": 2,
+      "to": 0,
+      "covered": "T|0001",
+      "mansion": "轸",
+      "uncovered_degree": 2,
+      "hub_degree": 7
+    },
+    {
+      "uncovered": "T|2001",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2000",
+      "mansion": "氐",
+      "uncovered_degree": 2,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2002",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2000",
+      "mansion": "氐",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2011",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2010",
+      "mansion": "危",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2012",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2010",
+      "mansion": "危",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2021",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2020",
+      "mansion": "参",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2022",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2020",
+      "mansion": "参",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2101",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2100",
+      "mansion": "尾",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2102",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2100",
+      "mansion": "尾",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2111",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2110",
+      "mansion": "奎",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2112",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2110",
+      "mansion": "奎",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2121",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2120",
+      "mansion": "柳",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2122",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2120",
+      "mansion": "柳",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2201",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2200",
+      "mansion": "牛",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2202",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2200",
+      "mansion": "牛",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2211",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2210",
+      "mansion": "昴",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2212",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2210",
+      "mansion": "昴",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2221",
+      "dim": 3,
+      "from": 1,
+      "to": 0,
+      "covered": "T|2220",
+      "mansion": "翼",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    },
+    {
+      "uncovered": "T|2222",
+      "dim": 3,
+      "from": 2,
+      "to": 0,
+      "covered": "T|2220",
+      "mansion": "翼",
+      "uncovered_degree": 1,
+      "hub_degree": 2
+    }
+  ],
+  "all_pass": true
+}
