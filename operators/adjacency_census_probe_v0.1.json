@@ -1,0 +1,73 @@
+{
+  "probe": "back_translator_adjacency_census",
+  "version": "v0.1",
+  "table_version": "v0.2",
+  "checks": {
+    "C1_edge_total": {
+      "undirected_edges": 324,
+      "expected_total": 324,
+      "directed_neighbor_count": 648,
+      "total_conserved": true,
+      "pass": true
+    },
+    "C2_class_partition": {
+      "named_named": 82,
+      "named_unnamed": 60,
+      "unnamed_unnamed": 182,
+      "classes_sum_to_total": 324,
+      "reach_regression_triples_match": true,
+      "reach_json_total_edges": 60,
+      "pass": true
+    },
+    "C3_layer_combo": {
+      "edges_by_layer_combo": {
+        "d0-d0": 81,
+        "d0-d1": 27,
+        "d0-d2": 27,
+        "d1-d1": 81,
+        "d1-d2": 27,
+        "d2-d2": 81
+      },
+      "distributions_sum_to_total": 324,
+      "pass": true
+    },
+    "C4_unnamed_subgraph": {
+      "unnamed_nodes": 53,
+      "component_count": 1,
+      "components": [
+        {
+          "size": 53,
+          "internal_edges": 182
+        }
+      ],
+      "internal_edges_sum": 182,
+      "unnamed_unnamed_edges": 182,
+      "edge_conservation": true,
+      "pass": true
+    },
+    "C5_named_subgraph_degree": {
+      "named_nodes": 28,
+      "named_named_edges": 82,
+      "degree_sum": 164,
+      "handshake_sum_equals_2e": true,
+      "degree_distribution": {
+        "1": 1,
+        "6": 26,
+        "7": 1
+      },
+      "degree_by_mansion_top": {
+        "T|0000": 7,
+        "T|0010": 6,
+        "T|0020": 6,
+        "T|0100": 6,
+        "T|0110": 6,
+        "T|0120": 6,
+        "T|0200": 6,
+        "T|0210": 6
+      },
+      "zhen_degree": 1,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
